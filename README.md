@@ -21,7 +21,7 @@
 </div>
 
 
-## 🚀 Merged Pull Requests
+## 🚀 Pull Requests
 
 <div align="center">
 
@@ -33,8 +33,6 @@
 
 </div>
 
-
-## 🚀 Open Pull Requests
 
 <div align="center">
 
