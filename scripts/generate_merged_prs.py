@@ -85,7 +85,7 @@ svg = '''<svg xmlns="http://www.w3.org/2000/svg"
       stroke-width="1"/>
 
 <text x="30" y="38" class="title">
-    ✦ MERGED PULL REQUESTS
+     MERGED PULL REQUESTS
 </text>
 
 <text x="30" y="112" class="number">
@@ -96,21 +96,77 @@ svg = '''<svg xmlns="http://www.w3.org/2000/svg"
     Successfully merged into open source
 </text>
 
-<circle cx="425" cy="85" r="27"
-        fill="#8b5cf6" opacity="0.12"/>
+<!-- Animated merge icon background -->
+<circle cx="425" cy="85" r="30"
+        fill="#8b5cf6" opacity="0.10">
+    <animate attributeName="r"
+             values="25;32;25"
+             dur="2.5s"
+             repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values="0.08;0.22;0.08"
+             dur="2.5s"
+             repeatCount="indefinite"/>
+</circle>
 
-<g transform="translate(405,65)"
-   stroke="#a78bfa"
+<!-- Rotating outer ring -->
+<circle cx="425" cy="85" r="25"
+        fill="none"
+        stroke="#8b5cf6"
+        stroke-width="1.5"
+        stroke-dasharray="5 7"
+        opacity="0.7">
+    <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="0 425 85"
+        to="360 425 85"
+        dur="8s"
+        repeatCount="indefinite"/>
+</circle>
+
+<!-- Merge connection -->
+<g stroke="#c4b5fd"
    stroke-width="3"
    fill="none"
    stroke-linecap="round"
    stroke-linejoin="round">
 
-    <circle cx="7" cy="7" r="5"/>
-    <circle cx="27" cy="27" r="5"/>
-    <path d="M7 12 V18 Q7 27 17 27 H22"/>
-    <path d="M22 22 L27 27 L22 32"/>
+    <path d="M415 70 V80 Q415 85 425 85 H435">
+        <animate attributeName="stroke-dasharray"
+                 values="0 50;50 0"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+    </path>
 
+    <path d="M425 85 V100"/>
+
+</g>
+
+<!-- Animated nodes -->
+<g fill="#a78bfa">
+    <circle cx="415" cy="70" r="4">
+        <animate attributeName="r"
+                 values="4;6;4"
+                 dur="1.5s"
+                 repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="435" cy="85" r="4">
+        <animate attributeName="r"
+                 values="4;6;4"
+                 dur="1.5s"
+                 begin="0.5s"
+                 repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="425" cy="100" r="4">
+        <animate attributeName="r"
+                 values="4;6;4"
+                 dur="1.5s"
+                 begin="1s"
+                 repeatCount="indefinite"/>
+    </circle>
 </g>
 
 <rect x="30" y="160" width="420" height="2"
