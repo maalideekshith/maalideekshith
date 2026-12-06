@@ -26,7 +26,7 @@
 <div align="center">
 
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Amaalideekshith">
-  <img src="./assets/merged-prs.svg"
+  <img src="./assets/merged-prs.svg?v=2"
        width="480"
        alt="Merged Pull Requests"/>
 </a>
