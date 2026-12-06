@@ -16,7 +16,7 @@
 
 <img src="./profile/stats.svg" width="59%" height="300" alt="GitHub Statistics" />
 
-<img src="./profile/top-langs.svg" width="49%" height="200" alt="Top Languages" />
+<img src="./profile/top-langs.svg" width="59%" height="200" alt="Top Languages" />
 
 </div>
 
