@@ -27,7 +27,7 @@ with urllib.request.urlopen(request) as response:
 
 count = data["total_count"]
 
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
+svg = '''<svg xmlns="http://www.w3.org/2000/svg"
      width="480" height="180" viewBox="0 0 480 180">
 
 <defs>
@@ -89,7 +89,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
 </text>
 
 <text x="30" y="112" class="number">
-    {count}
+    __COUNT__
 </text>
 
 <text x="32" y="143" class="subtitle">
@@ -118,6 +118,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg"
 
 </svg>
 '''
+
+svg = svg.replace("__COUNT__", str(count))
 
 output = Path("assets/merged-prs.svg")
 output.parent.mkdir(parents=True, exist_ok=True)
